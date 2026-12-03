@@ -9,12 +9,12 @@ This version has breaking changes — APIs, conventions, and file structure may 
 ## Hard Constraints
 
 - Always validate. If source code is available, validate with source code.
-- Bun only. Do not use `npm`, `pnpm`, or `yarn`; keep `bun.lock` as the only lockfile.
+- Bun only. Do not use `npm`, `pnpm`, or `yarn`; keep `bun.lock` as the only lockfile. The one exception is the weekly skills refresh workflow, which runs known-good-route's updater and the skills CLI on Node in CI; it adds no dependency or lockfile.
 - This is a static Next.js App Router site. Keep `output: "export"` in `next.config.ts` unless the deployment model changes.
 - Use TypeScript, React, Tailwind, and Biome. Do not add ESLint or Prettier.
 - Keep route files under `src/app`; put reusable domain logic under a named `src/<domain>/` folder.
 - Do not create `src/lib`, `src/helpers`, or catch-all utility folders.
-- Installed project skills are managed with `bunx skills`; do not hand-edit `.agents/skills`, `agent/skills`, or `skills-lock.json`.
+- Installed project skills are managed with `bunx skills`; do not hand-edit `.agents/skills` or `skills-lock.json`.
 
 ## Runtime / Commands
 
