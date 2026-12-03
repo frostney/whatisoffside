@@ -14,7 +14,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - Use TypeScript, React, Tailwind, and Biome. Do not add ESLint or Prettier.
 - Keep route files under `src/app`; put reusable domain logic under a named `src/<domain>/` folder.
 - Do not create `src/lib`, `src/helpers`, or catch-all utility folders.
-- Installed project skills are managed with `bunx skills`; do not hand-edit `.agents/skills`, `agent/skills`, or `skills-lock.json`.
+- Installed project skills are managed with `bunx skills`; do not hand-edit `.agents/skills` or `skills-lock.json`.
 
 ## Runtime / Commands
 
