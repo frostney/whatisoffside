@@ -54,12 +54,6 @@
       "sourceType": "github",
       "skillPath": "react-stack/SKILL.md",
       "computedHash": "60ec6da46ece07faf189ee8fd5d7787113d2503c0273555d660b0314cfab5b61"
-    },
-    "software-engineering-excellence": {
-      "source": "frostney/known-good-route",
-      "sourceType": "github",
-      "skillPath": "software-engineering-excellence/SKILL.md",
-      "computedHash": "e6acbc5075d17a9c6c5bf023ccf29ee7a43cf5ee77072b763986e146276e93c8"
     }
   }
 }
